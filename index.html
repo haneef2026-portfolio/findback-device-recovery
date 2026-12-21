@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FindBack | Device Recovery</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>FindBack</h1><p>Lost. Found. Reunited.</p></header>
+<main><section><h2>Community device reports</h2><p>Local demonstration — reports are stored only in this browser, not shared online.</p>
+<label for="search">Search reports</label><input id="search" placeholder="Brand, model or city"><div id="reports" aria-live="polite"></div></section>
+<section><h2>Submit a report</h2><form id="report-form">
+<label>Report type<select name="type"><option>Lost</option><option>Found</option></select></label>
+<label>Brand<input name="brand" required maxlength="50" placeholder="e.g. Samsung"></label>
+<label>Model<input name="model" required maxlength="80" placeholder="e.g. Galaxy A9"></label>
+<label>Colour<input name="colour" required maxlength="40"></label>
+<label>City or general area<input name="area" required maxlength="80" placeholder="e.g. Abuja"></label>
+<p>Do not enter names, phone numbers, passwords, IMEI numbers or exact addresses.</p>
+<button type="submit">Save report</button></form><p id="status" role="status"></p></section></main>
+<footer>FindBack · Prototype · No live tracking</footer><script src="app.js"></script></body></html>
